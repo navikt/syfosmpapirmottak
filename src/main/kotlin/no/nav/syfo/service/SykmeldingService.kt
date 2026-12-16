@@ -259,7 +259,7 @@ class SykmeldingService(
                                 journalpostId = journalpostId,
                                 fnr = pasient.fnr,
                                 aktorId = pasient.aktorId,
-                                dokumentInfoId = dokumentInfoId,
+                                dokumentInfoId = dokumentInfoId ?: dokumentInfoIdPdf,
                                 datoOpprettet = datoOpprettet,
                                 temaEndret = temaEndret,
                                 loggingMeta = loggingMeta,
